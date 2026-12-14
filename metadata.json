@@ -1,0 +1,6 @@
+{
+  "name": "gg.haze — Portafolio Full Stack & Backend",
+  "description": "Portafolio profesional oscuro de gg.haze (P30RR3): arquitectura backend, sistemas en tiempo real, Go, TypeScript, React 19, Docker e IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
